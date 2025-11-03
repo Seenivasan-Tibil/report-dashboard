@@ -1,0 +1,42 @@
+.selected-tab{
+    color: #A98467;
+    border-bottom: 2px solid #A98467;
+    font-weight: 700;
+}
+
+.unselected-tab{
+    color: #6C584C;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.calendar-popup {
+  max-width: 100vw;
+  overflow-x: auto;
+  right: 0;
+  left: auto;
+}
+.custom-select-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-select {
+  padding-right: 2.5rem;
+}
+
+.custom-icon {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.label-dropdown {
+  font-size: 14px;
+  font-weight: 700;
+  color: #8F8F8F;
+  margin-bottom: 10px;
+}

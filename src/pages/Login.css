@@ -1,0 +1,47 @@
+.login-container {
+  box-shadow: 4px 4px 6px 0px #A9846740, -4px -4px 4px 0px #A9846740;
+  border-radius: 1rem; /* optional for rounded corners */
+  background-color: #fff;
+  padding: 50px;
+  height: 400px;
+  width: 90%;
+}
+
+.input-style {
+  border: 1px solid #6C584C;
+  border-radius: 4px;
+  font-weight: 400;
+  font-size: 14px;
+  outline: none;
+  margin-top: 10px;
+}
+
+.forgot-password {
+  color: #6C584C;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #A3A3A3;
+}
+
+.sign-button {
+  background-color: #6C584C;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-radius: 4px;
+  font-size: 14px;
+  box-shadow: 2px 2px 6px 0px #36006B12,-2px -2px 4px 0px #36006B12;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
